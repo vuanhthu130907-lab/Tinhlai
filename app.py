@@ -1,7 +1,7 @@
 import streamlit as st
-st.image("logo.jpg")
+st.image("FB_IMG_1780628840693.jpg")
 # Tiêu đề app
-st.title("APP TÍNH TIỀN GỬI TIẾT KIỆM_ĐỀ TÀI 2_TS. VŨ ĐỨC BÌNH")
+st.title("APP TÍNH TIỀN GỬI TIẾT KIỆM_ĐỀ TÀI 4_Vũ Thị Anh Thư")
 
 # Nhập dữ liệu
 C = st.number_input(
